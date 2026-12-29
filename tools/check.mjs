@@ -447,13 +447,10 @@ try {
   }
   manifestFiles.sort((left, right) => left.path.localeCompare(right.path));
 
-  const v090Commit = run('git', ['rev-parse', 'v0.9.0^{commit}']);
-  const v100Commit = run('git', ['rev-parse', 'v1.0.0^{commit}']);
   const manifest = {
     generatedAt: new Date().toISOString(),
     project: '退潮档案 / The Ebb File',
     version: 'v1.0.0',
-    tags: { v0_9_0: v090Commit, v1_0_0: v100Commit },
     sourcePolicy:
       '全部游戏代码、叙事、SVG、文档和录制由本代理原创或由本项目工具生成；运行时无第三方依赖。原始 JPG 帧序列未逐文件列入清单，可由 tools/playtest.mjs 复现。',
     files: manifestFiles
@@ -465,7 +462,6 @@ try {
     checkedAt: new Date().toISOString(),
     project: '退潮档案 / The Ebb File',
     projectVersion: 'v1.0.0',
-    tags: { v0_9_0: v090Commit, v1_0_0: v100Commit },
     toolchain: {
       node: process.version,
       platform: `${process.platform} ${process.arch}`,

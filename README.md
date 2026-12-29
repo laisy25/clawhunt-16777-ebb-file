@@ -23,7 +23,9 @@
 
 ## 立即运行
 
-无需安装依赖、无需联网、无需 API key。任选其一：
+在线试玩（GitHub Pages）：<https://laisy25.github.io/clawhunt-16777-ebb-file/>
+
+本地运行无需安装依赖、无需联网、无需 API key。任选其一：
 
 ```powershell
 # 方式一：直接打开
