@@ -1,0 +1,692 @@
+{
+  "checkedAt": "2026-12-29T21:24:39.046Z",
+  "project": "退潮档案 / The Ebb File",
+  "projectVersion": "v1.0.0",
+  "tags": {
+    "v0_9_0": "05fc9e94420c312da388daf27c7072e72f2f0d2c",
+    "v1_0_0": "02e1135e7386ba52704e391d93a07a58d0fbe239"
+  },
+  "toolchain": {
+    "node": "v24.14.0",
+    "platform": "win32 x64",
+    "chrome": "Chrome 159.0.8154.113 (capture-time environment; see evidence summaries)",
+    "ffprobe": "ffprobe version 8.0.1-full_build-www.gyan.dev Copyright (c) 2007-2025 the FFmpeg developers"
+  },
+  "totals": {
+    "checks": 134,
+    "passed": 134,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "name": "index.html exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "game reports v1.0.0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "input lock is 300ms",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard handler ignores event.repeat",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all required runtime files exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "package version is 1.0.0",
+      "ok": true,
+      "detail": "1.0.0"
+    },
+    {
+      "name": "no runtime npm dependencies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no dev dependencies required",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "runtime files have no external URL, fetch, WebSocket or XHR",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "SVG assets have no remote references, scripts or embedded images",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "public text files contain no local workspace paths",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "public text files contain no private keys or GitHub tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "git tags v0.9.0 and v1.0.0 exist",
+      "ok": true,
+      "detail": "v0.9.0, v1.0.0"
+    },
+    {
+      "name": "game files match the v1.0.0 tag",
+      "ok": true,
+      "detail": "no differences"
+    },
+    {
+      "name": "game files are committed",
+      "ok": true,
+      "detail": "clean"
+    },
+    {
+      "name": "v0.9.0 baseline has the pre-fix input behavior",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0 tag has the fixed input behavior",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "story graph evidence exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "story graph reaches five endings",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "story graph reaches every node",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "story graph reaches truth with tape and journalist",
+      "ok": true,
+      "detail": "[\"verify\",\"back\",\"open_box\",\"continue\",\"play_tape\",\"back\",\"visit_journalist\",\"play_for_her\",\"back\",\"decide\",\"truth\"]"
+    },
+    {
+      "name": "v1.0.0-truth: summary and timeline exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-truth: version is v1.0.0",
+      "ok": true,
+      "detail": "v1.0.0"
+    },
+    {
+      "name": "v1.0.0-truth: route is truth",
+      "ok": true,
+      "detail": "truth"
+    },
+    {
+      "name": "v1.0.0-truth: final phase is ending",
+      "ok": true,
+      "detail": "ending"
+    },
+    {
+      "name": "v1.0.0-truth: final scene is ending_truth",
+      "ok": true,
+      "detail": "ending_truth"
+    },
+    {
+      "name": "v1.0.0-truth: final ending is A",
+      "ok": true,
+      "detail": "A"
+    },
+    {
+      "name": "v1.0.0-truth: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-truth: no abort reason",
+      "ok": true,
+      "detail": "null"
+    },
+    {
+      "name": "v1.0.0-truth: input count matches",
+      "ok": true,
+      "detail": "17 vs 17"
+    },
+    {
+      "name": "v1.0.0-truth: expected input count 17",
+      "ok": true,
+      "detail": "17"
+    },
+    {
+      "name": "v1.0.0-truth: accepted input count is 17",
+      "ok": true,
+      "detail": "17"
+    },
+    {
+      "name": "v1.0.0-truth: state snapshot count matches",
+      "ok": true,
+      "detail": "185 vs 185"
+    },
+    {
+      "name": "v1.0.0-truth: final evidence count is 6",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "v1.0.0-truth: input sequence is contiguous",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-truth: every input has before and after state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-truth: every input has non-empty scene states",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-truth: start input goes menu -> playing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-truth: final input after-state matches final summary state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-truth: state snapshots include final state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-truth: final flag heardTape is true",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-truth: final flag journalistInformed is true",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-truth: trajectory.mp4 exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-truth: frames.json exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-truth: video duration matches 30fps frame count",
+      "ok": true,
+      "detail": "video=28.2, nominal=28.2"
+    },
+    {
+      "name": "v1.0.0-truth: video duration is within one frame of timestamp span",
+      "ok": true,
+      "detail": "video=28.2, span=28.215"
+    },
+    {
+      "name": "v1.0.0-truth: frame metadata count matches summary",
+      "ok": true,
+      "detail": "65 vs 65"
+    },
+    {
+      "name": "v1.0.0-truth: frame metadata has start/end timestamps",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-truth: input video offsets count matches inputs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-truth: listed screenshots exist",
+      "ok": true,
+      "detail": "menu.png, step-verify.png, step-after-open.png, ending-A.png"
+    },
+    {
+      "name": "v1.0.0-silence: summary and timeline exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-silence: version is v1.0.0",
+      "ok": true,
+      "detail": "v1.0.0"
+    },
+    {
+      "name": "v1.0.0-silence: route is silence",
+      "ok": true,
+      "detail": "silence"
+    },
+    {
+      "name": "v1.0.0-silence: final phase is ending",
+      "ok": true,
+      "detail": "ending"
+    },
+    {
+      "name": "v1.0.0-silence: final scene is ending_silence",
+      "ok": true,
+      "detail": "ending_silence"
+    },
+    {
+      "name": "v1.0.0-silence: final ending is D",
+      "ok": true,
+      "detail": "D"
+    },
+    {
+      "name": "v1.0.0-silence: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-silence: no abort reason",
+      "ok": true,
+      "detail": "null"
+    },
+    {
+      "name": "v1.0.0-silence: input count matches",
+      "ok": true,
+      "detail": "7 vs 7"
+    },
+    {
+      "name": "v1.0.0-silence: expected input count 7",
+      "ok": true,
+      "detail": "7"
+    },
+    {
+      "name": "v1.0.0-silence: accepted input count is 7",
+      "ok": true,
+      "detail": "7"
+    },
+    {
+      "name": "v1.0.0-silence: state snapshot count matches",
+      "ok": true,
+      "detail": "81 vs 81"
+    },
+    {
+      "name": "v1.0.0-silence: final evidence count is 6",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "v1.0.0-silence: input sequence is contiguous",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-silence: every input has before and after state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-silence: every input has non-empty scene states",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-silence: start input goes menu -> playing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-silence: final input after-state matches final summary state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-silence: state snapshots include final state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-silence: trajectory.mp4 exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-silence: frames.json exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-silence: video duration matches 30fps frame count",
+      "ok": true,
+      "detail": "video=12.233333, nominal=12.233"
+    },
+    {
+      "name": "v1.0.0-silence: video duration is within one frame of timestamp span",
+      "ok": true,
+      "detail": "video=12.233333, span=12.233"
+    },
+    {
+      "name": "v1.0.0-silence: frame metadata count matches summary",
+      "ok": true,
+      "detail": "51 vs 51"
+    },
+    {
+      "name": "v1.0.0-silence: frame metadata has start/end timestamps",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-silence: input video offsets count matches inputs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-silence: listed screenshots exist",
+      "ok": true,
+      "detail": "menu.png, step-verify.png, step-after-open.png, ending-D.png"
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: summary and timeline exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: version is v0.9.0",
+      "ok": true,
+      "detail": "v0.9.0"
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: route is bug",
+      "ok": true,
+      "detail": "bug"
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: final phase is playing",
+      "ok": true,
+      "detail": "playing"
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: final scene is after_open",
+      "ok": true,
+      "detail": "after_open"
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: no abort reason",
+      "ok": true,
+      "detail": "null"
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: input count matches",
+      "ok": true,
+      "detail": "5 vs 5"
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: expected input count 5",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: accepted input count is 5",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: state snapshot count matches",
+      "ok": true,
+      "detail": "33 vs 33"
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: final evidence count is 6",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: input sequence is contiguous",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: every input has before and after state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: every input has non-empty scene states",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: start input goes menu -> playing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: final input after-state matches final summary state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: state snapshots include final state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: bug proof shows repeated key skipped a scene",
+      "ok": true,
+      "detail": "{\"route\":\"bug\",\"expectedScene\":\"open_box\",\"afterFirstScene\":\"open_box\",\"afterSecondScene\":\"after_open\",\"afterFirstInputs\":4,\"afterSecondInputs\":5,\"secondAction\":\"continue\",\"secondKeyGapMs\":230,\"secondKeyTarget\":\"open_box\",\"repeatedKeySkippedScene\":true}"
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: trajectory.mp4 exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: frames.json exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: video duration matches 30fps frame count",
+      "ok": true,
+      "detail": "video=3.133333, nominal=3.133"
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: video duration is within one frame of timestamp span",
+      "ok": true,
+      "detail": "video=3.133333, span=3.133"
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: frame metadata count matches summary",
+      "ok": true,
+      "detail": "16 vs 16"
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: frame metadata has start/end timestamps",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: input video offsets count matches inputs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v0.9.0-key-repeat-bug: listed screenshots exist",
+      "ok": true,
+      "detail": "menu.png, final.png"
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: summary and timeline exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: version is v1.0.0",
+      "ok": true,
+      "detail": "v1.0.0"
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: route is bug",
+      "ok": true,
+      "detail": "bug"
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: final phase is playing",
+      "ok": true,
+      "detail": "playing"
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: final scene is open_box",
+      "ok": true,
+      "detail": "open_box"
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: no abort reason",
+      "ok": true,
+      "detail": "null"
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: input count matches",
+      "ok": true,
+      "detail": "5 vs 5"
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: expected input count 5",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: accepted input count is 4",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: state snapshot count matches",
+      "ok": true,
+      "detail": "35 vs 35"
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: final evidence count is 6",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: input sequence is contiguous",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: every input has before and after state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: every input has non-empty scene states",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: start input goes menu -> playing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: final input after-state matches final summary state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: state snapshots include final state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: fixed proof shows repeated key stayed in open_box",
+      "ok": true,
+      "detail": "{\"route\":\"bug\",\"expectedScene\":\"open_box\",\"afterFirstScene\":\"open_box\",\"afterSecondScene\":\"open_box\",\"afterFirstInputs\":4,\"afterSecondInputs\":4,\"secondAction\":\"open_box\",\"secondKeyGapMs\":241,\"secondKeyTarget\":\"desk\",\"repeatedKeySkippedScene\":false}"
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: trajectory.mp4 exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: frames.json exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: video duration matches 30fps frame count",
+      "ok": true,
+      "detail": "video=3.066667, nominal=3.067"
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: video duration is within one frame of timestamp span",
+      "ok": true,
+      "detail": "video=3.066667, span=3.083"
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: frame metadata count matches summary",
+      "ok": true,
+      "detail": "13 vs 13"
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: frame metadata has start/end timestamps",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: input video offsets count matches inputs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v1.0.0-key-repeat-fixed: listed screenshots exist",
+      "ok": true,
+      "detail": "menu.png, final.png"
+    },
+    {
+      "name": "review index lists BUG-001 as fixed from v0.9.0 to v1.0.0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "review index records the automated reviewer as non-human",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "source manifest written",
+      "ok": true,
+      "detail": "50 files"
+    }
+  ]
+}

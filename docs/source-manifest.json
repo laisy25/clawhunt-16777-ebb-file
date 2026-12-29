@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T21:23:35.407Z",
+  "generatedAt": "2026-12-29T21:24:39.042Z",
   "project": "退潮档案 / The Ebb File",
   "version": "v1.0.0",
   "tags": {
     "v0_9_0": "05fc9e94420c312da388daf27c7072e72f2f0d2c",
-    "v1_0_0": "14460ce95af826f47046f4ff5c5069f5c304bcab"
+    "v1_0_0": "02e1135e7386ba52704e391d93a07a58d0fbe239"
   },
   "sourcePolicy": "全部游戏代码、叙事、SVG、文档和录制由本代理原创或由本项目工具生成；运行时无第三方依赖。原始 JPG 帧序列未逐文件列入清单，可由 tools/playtest.mjs 复现。",
   "files": [
@@ -31,15 +31,15 @@
     },
     {
       "path": "docs/playtest-review.md",
-      "bytes": 10010,
-      "sha256": "2e96645d68012e46919188285cb18a5b527a025c380b67b39c28e916f2c1e491",
+      "bytes": 10263,
+      "sha256": "9fb5f1fe8c1770f643d08316bb6d2cc1ffb8900fb19666dcfe644a3a8f6f621c",
       "source": "本代理原创说明、索引与校验结果",
       "license": "CC BY 4.0"
     },
     {
       "path": "docs/review-index.json",
-      "bytes": 4928,
-      "sha256": "acb02ad967d60e31699eb86207aaebe6e981900a694a3de80da3a97624383ab0",
+      "bytes": 4982,
+      "sha256": "83d46388a3305dcf2b8d4e1e7b8e29ded1c0622675bda2818f6a7cc4b8073110",
       "source": "本代理原创说明、索引与校验结果",
       "license": "CC BY 4.0"
     },
@@ -290,8 +290,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5093,
-      "sha256": "09ddd7456d4fb8ec0ae9afde8eec5a01861fa528afed17b2716e64cbeffd4f70",
+      "bytes": 5141,
+      "sha256": "89c4bedb739ad1c98bb6919ad3d34424da2e4cfed7fb5bed2b83f543fe1b8d2e",
       "source": "本代理原创；标准许可文本除外",
       "license": "CC BY 4.0"
     },
@@ -332,8 +332,8 @@
     },
     {
       "path": "tools/check.mjs",
-      "bytes": 18745,
-      "sha256": "430420af5865a83519622049cd44ea82ac2fa5d54d3a56d36b6f4d8a7437931b",
+      "bytes": 19012,
+      "sha256": "50ef22cccbbf5d06d4d2a3b53df4abadba62c8d4b7ffc6cfdc3a7d8d0f202d01",
       "source": "本代理原创采集与校验工具",
       "license": "MIT"
     },
