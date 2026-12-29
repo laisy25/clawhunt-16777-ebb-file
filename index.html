@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="《退潮档案》——一部关于旧档室、白鹭号与一只不在册箱子的原创叙事推理原型。">
+  <title>退潮档案 · The Ebb File</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#startBtn">跳到开始按钮</a>
+  <div class="backdrop" aria-hidden="true">
+    <img src="src/assets/harbor.svg" alt="">
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div id="app" data-phase="menu">
+    <header id="topbar" class="topbar" hidden>
+      <div class="brand">
+        <span class="brand-seal" aria-hidden="true">退</span>
+        <div class="brand-copy">
+          <span class="brand-line">雾岬港 · 旧档室</span>
+          <span class="brand-title">退潮档案</span>
+        </div>
+      </div>
+      <div class="case-tag" aria-label="案件编号">
+        <span class="case-tag-label">CASE</span>
+        <span class="case-tag-value">潮汐-17</span>
+      </div>
+      <button id="topEvidenceBtn" class="evidence-trigger" type="button" disabled>
+        <span class="evidence-trigger-icon" aria-hidden="true">▤</span>
+        <span>证物袋</span>
+        <span id="topEvidenceCount" class="evidence-trigger-count">0/6</span>
+      </button>
+    </header>
+
+    <main>
+      <section id="menu" class="screen menu" aria-labelledby="menuTitle">
+        <div class="menu-copy">
+          <p class="eyebrow">夜间代管 · 最后一班岗</p>
+          <h1 id="menuTitle">退潮档案</h1>
+          <p class="menu-latin">THE EBB FILE</p>
+          <p class="menu-tagline">有些档案不是被封存，是被海水反复抄写。</p>
+          <p class="menu-lead">
+            雾岬港旧档室，最后一夜。凌晨五点，整间屋子会被清空。一个自称沈若岚女儿的人，带着半张 1998 年的存根站在门外——她想要一只不在册的箱子。
+          </p>
+          <dl class="menu-facts" aria-label="本作篇幅">
+            <div>
+              <dt>结局</dt>
+              <dd><span id="menuEndingCount">5</span> 个</dd>
+            </div>
+            <div>
+              <dt>证物</dt>
+              <dd><span id="menuEvidenceCount">6</span> 件</dd>
+            </div>
+            <div>
+              <dt>一晚</dt>
+              <dd>约 8 分钟</dd>
+            </div>
+          </dl>
+          <button id="startBtn" class="primary-button" type="button">
+            <span>开始值班</span>
+            <span class="button-arrow" aria-hidden="true">→</span>
+          </button>
+          <p class="menu-note">
+            本作是无外部素材的原创 H5 叙事原型。试玩记录由自动化代理完成，不是真人玩家样本。
+          </p>
+        </div>
+        <p class="menu-version"><span id="versionLabel">v0.9.0</span> · 原创叙事原型</p>
+      </section>
+
+      <section id="playView" class="screen play" hidden>
+        <article class="scene" aria-labelledby="playTitle">
+          <div class="scene-meta">
+            <span id="playAct" class="scene-act">第一幕</span>
+            <span id="playKicker" class="scene-kicker"></span>
+          </div>
+          <h2 id="playTitle" class="scene-title"></h2>
+          <div id="prose" class="prose" aria-live="polite"></div>
+          <div id="choices" class="choices" role="group" aria-label="可选行动"></div>
+        </article>
+
+        <aside id="evidencePanel" class="evidence-panel" aria-label="证物袋">
+          <div class="panel-head">
+            <span class="panel-kicker">证物袋</span>
+            <span id="evidenceCount" class="panel-count">0 / 6</span>
+          </div>
+          <div id="evidenceList" class="evidence-list"></div>
+          <p class="panel-note">点击证物可查看细节与可核对之处。</p>
+        </aside>
+      </section>
+
+      <section id="endingView" class="screen ending" aria-labelledby="endingTitle" hidden>
+        <p id="endingKicker" class="ending-kicker"></p>
+        <h2 id="endingTitle" class="ending-title"></h2>
+        <p id="endingNote" class="ending-note"></p>
+        <div id="endingProse" class="prose ending-prose"></div>
+        <p id="endingStats" class="ending-stats"></p>
+        <div class="ending-actions">
+          <button id="endingEvidenceBtn" class="ghost-button" type="button" disabled>回看证物（0）</button>
+          <button id="restartBtn" class="primary-button" type="button">重新值班</button>
+          <button id="menuBtn" class="text-button" type="button">回到标题</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>雾岬港 · 虚构地点与人物</span>
+      <span>原创叙事原型 · 离线运行</span>
+    </footer>
+  </div>
+
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button id="modalClose" class="modal-close" type="button" aria-label="关闭证物">×</button>
+      <div class="modal-heading">
+        <span id="modalNumeral" class="modal-numeral"></span>
+        <span id="modalKind" class="modal-kind"></span>
+      </div>
+      <div id="modalNav" class="modal-evidence-nav" aria-label="切换证物"></div>
+      <h2 id="modalTitle" class="modal-title"></h2>
+      <p id="modalDetail" class="modal-detail"></p>
+      <p id="modalFinding" class="modal-finding"></p>
+    </div>
+  </div>
+
+  <div id="srStatus" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <script src="src/story.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "the-ebb-file",
+  "version": "0.9.0",
+  "private": true,
+  "description": "退潮档案 — 原创 H5 叙事推理原型与试玩评审样例",
+  "license": "MIT",
+  "scripts": {
+    "start": "node tools/server.mjs",
+    "playtest:truth": "node tools/playtest.mjs --route truth --out evidence/v1.0.0-truth --label v1.0.0-truth",
+    "playtest:silence": "node tools/playtest.mjs --route silence --out evidence/v1.0.0-silence --label v1.0.0-silence",
+    "playtest:bug": "node tools/playtest.mjs --route bug --out evidence/v0.9.0-key-repeat-bug --label v0.9.0-key-repeat-bug",
+    "playtest:fixed": "node tools/playtest.mjs --route bug --out evidence/v1.0.0-key-repeat-fixed --label v1.0.0-key-repeat-fixed",
+    "check": "node tools/check.mjs"
+  }
+}

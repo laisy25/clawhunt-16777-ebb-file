@@ -1,0 +1,7 @@
+node_modules/
+evidence/*/frames/
+evidence/*/frames.concat.txt
+evidence/*/error.png
+*.log
+.DS_Store
+Thumbs.db
