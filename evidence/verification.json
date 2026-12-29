@@ -1,11 +1,7 @@
 {
-  "checkedAt": "2026-12-29T21:24:39.046Z",
+  "checkedAt": "2026-12-29T21:28:54.606Z",
   "project": "退潮档案 / The Ebb File",
   "projectVersion": "v1.0.0",
-  "tags": {
-    "v0_9_0": "05fc9e94420c312da388daf27c7072e72f2f0d2c",
-    "v1_0_0": "02e1135e7386ba52704e391d93a07a58d0fbe239"
-  },
   "toolchain": {
     "node": "v24.14.0",
     "platform": "win32 x64",

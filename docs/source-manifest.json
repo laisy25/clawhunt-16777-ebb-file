@@ -1,11 +1,7 @@
 {
-  "generatedAt": "2026-12-29T21:24:39.042Z",
+  "generatedAt": "2026-12-29T21:28:54.603Z",
   "project": "退潮档案 / The Ebb File",
   "version": "v1.0.0",
-  "tags": {
-    "v0_9_0": "05fc9e94420c312da388daf27c7072e72f2f0d2c",
-    "v1_0_0": "02e1135e7386ba52704e391d93a07a58d0fbe239"
-  },
   "sourcePolicy": "全部游戏代码、叙事、SVG、文档和录制由本代理原创或由本项目工具生成；运行时无第三方依赖。原始 JPG 帧序列未逐文件列入清单，可由 tools/playtest.mjs 复现。",
   "files": [
     {
@@ -290,8 +286,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5141,
-      "sha256": "89c4bedb739ad1c98bb6919ad3d34424da2e4cfed7fb5bed2b83f543fe1b8d2e",
+      "bytes": 5240,
+      "sha256": "cfa4b3848284e6e8f55bf9f75cf4834772501b2885738c0d2bd1b0b6e3ed4fa5",
       "source": "本代理原创；标准许可文本除外",
       "license": "CC BY 4.0"
     },
@@ -332,8 +328,8 @@
     },
     {
       "path": "tools/check.mjs",
-      "bytes": 19012,
-      "sha256": "50ef22cccbbf5d06d4d2a3b53df4abadba62c8d4b7ffc6cfdc3a7d8d0f202d01",
+      "bytes": 18770,
+      "sha256": "1782ceb7b2b92a54ef101acc2c09ef2ebbf87f894bc37ea0a15e307987be9442",
       "source": "本代理原创采集与校验工具",
       "license": "MIT"
     },
