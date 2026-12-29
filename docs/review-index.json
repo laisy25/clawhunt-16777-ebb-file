@@ -1,0 +1,145 @@
+{
+  "project": "退潮档案 / The Ebb File",
+  "reviewedVersion": "v1.0.0",
+  "reviewedAt": "2026-12-30",
+  "reviewer": {
+    "kind": "automated proxy player",
+    "human": false,
+    "note": "读取只读状态并用真实指针/键盘事件操作；不是真人玩家样本。"
+  },
+  "environment": {
+    "os": "Windows",
+    "chrome": "159.0.8154.113 headless",
+    "viewport": "1280x800",
+    "deviceScaleFactor": 1,
+    "node": "v24.14.0",
+    "ffmpeg": "8.0.1",
+    "video": "H.264 / yuv420p / 30fps"
+  },
+  "sessions": [
+    {
+      "id": "S-01",
+      "version": "v1.0.0",
+      "route": "truth",
+      "ending": "A",
+      "endingTitle": "潮水会记得",
+      "inputs": 17,
+      "evidence": "6/6",
+      "durationSeconds": 28.215,
+      "consoleErrors": 0,
+      "path": "evidence/v1.0.0-truth/",
+      "video": "evidence/v1.0.0-truth/trajectory.mp4",
+      "timeline": "evidence/v1.0.0-truth/timeline.jsonl",
+      "summary": "evidence/v1.0.0-truth/summary.json"
+    },
+    {
+      "id": "S-02",
+      "version": "v1.0.0",
+      "route": "silence",
+      "ending": "D",
+      "endingTitle": "静默",
+      "inputs": 7,
+      "evidence": "6/6",
+      "durationSeconds": 12.233,
+      "consoleErrors": 0,
+      "path": "evidence/v1.0.0-silence/",
+      "video": "evidence/v1.0.0-silence/trajectory.mp4",
+      "timeline": "evidence/v1.0.0-silence/timeline.jsonl",
+      "summary": "evidence/v1.0.0-silence/summary.json"
+    },
+    {
+      "id": "R-01",
+      "version": "v0.9.0",
+      "route": "bug",
+      "ending": null,
+      "finalScene": "after_open",
+      "inputs": 5,
+      "durationSeconds": 3.133,
+      "consoleErrors": 0,
+      "path": "evidence/v0.9.0-key-repeat-bug/",
+      "summary": "evidence/v0.9.0-key-repeat-bug/summary.json"
+    },
+    {
+      "id": "R-02",
+      "version": "v1.0.0",
+      "route": "bug",
+      "ending": null,
+      "finalScene": "open_box",
+      "inputs": 4,
+      "durationSeconds": 3.083,
+      "consoleErrors": 0,
+      "path": "evidence/v1.0.0-key-repeat-fixed/",
+      "summary": "evidence/v1.0.0-key-repeat-fixed/summary.json"
+    }
+  ],
+  "findings": [
+    {
+      "id": "BUG-001",
+      "severity": "P2",
+      "status": "fixed",
+      "affects": ["v0.9.0"],
+      "fixedIn": "v1.0.0",
+      "scene": "desk -> open_box",
+      "route": "bug",
+      "title": "键盘连续输入跳过新场景",
+      "reproduction": [
+        "使用 v0.9.0，从标题开始。",
+        "选择 verify 核对存根，再选择 back 回到登记台。",
+        "在约 230ms 内连续按两次数字键 1。"
+      ],
+      "expected": "第一次进入 open_box；第二次不触发新场景的 continue，仍停在 open_box。",
+      "actual": "第二次输入触发 continue，进入 after_open，跳过“空箱不空”的整个场景。",
+      "measurements": {
+        "before": {
+          "afterFirstScene": "open_box",
+          "afterFirstInputs": 4,
+          "afterSecondScene": "after_open",
+          "afterSecondInputs": 5,
+          "secondAction": "continue",
+          "secondKeyGapMs": 230
+        },
+        "after": {
+          "afterFirstScene": "open_box",
+          "afterFirstInputs": 4,
+          "afterSecondScene": "open_box",
+          "afterSecondInputs": 4,
+          "secondAction": "open_box",
+          "secondKeyGapMs": 241
+        }
+      },
+      "rootCause": "v0.9.0 在场景切换后没有输入锁；键盘处理未过滤 event.repeat。第一次按键渲染新节点，第二次按键落在新节点的第一个选项。",
+      "fix": "v1.0.0 设置 INPUT_LOCK_MS = 300，并在键盘处理中要求 !event.repeat。",
+      "evidence": {
+        "before": "evidence/v0.9.0-key-repeat-bug/",
+        "after": "evidence/v1.0.0-key-repeat-fixed/",
+        "beforeProof": "evidence/v0.9.0-key-repeat-bug/summary.json#/bugProof/proof",
+        "afterProof": "evidence/v1.0.0-key-repeat-fixed/summary.json#/bugProof/proof"
+      }
+    },
+    {
+      "id": "UX-002",
+      "severity": "P3",
+      "status": "fixed",
+      "affects": ["v0.9.0"],
+      "fixedIn": "v1.0.0",
+      "scene": "decision -> ending_silence",
+      "route": "silence",
+      "title": "切换场景后未回到顶部",
+      "verification": "partial",
+      "note": "制作中发现并修复；未单独保留 v0.9.0 的失败录像，因此不计入可复核的版本级缺陷。v1.0.0 的 ending-D 截图从结局标题开始。",
+      "fix": "每次场景/结局渲染时执行 window.scrollTo(0, 0)。",
+      "evidence": {
+        "after": "evidence/v1.0.0-silence/ending-D.png"
+      }
+    }
+  ],
+  "storyGraph": "evidence/story-graph.json",
+  "verification": "evidence/verification.json",
+  "notCovered": [
+    "真人玩家与主观情绪/体验评分",
+    "iOS/Android 真机、Safari、屏幕阅读器实机长测",
+    "音频、配音、听觉体验",
+    "长稳/帧率分布/低端设备性能",
+    "未逐条录制的结局（B、C、E）"
+  ]
+}

@@ -2,8 +2,8 @@
 (function () {
   'use strict';
 
-  const VERSION = 'v0.9.0';
-  const INPUT_LOCK_MS = 0;
+  const VERSION = 'v1.0.0';
+  const INPUT_LOCK_MS = 300;
   const STORY = window.STORY;
   const $ = (id) => document.getElementById(id);
 
@@ -274,6 +274,7 @@
   }
 
   function render() {
+    window.scrollTo(0, 0);
     const app = $('app');
     app.dataset.phase = state.phase;
     const node = currentNode();
@@ -394,7 +395,7 @@
         trapFocus(event);
         return;
       }
-      if (state.phase === 'playing' && /^[1-9]$/.test(event.key)) {
+      if (state.phase === 'playing' && !event.repeat && /^[1-9]$/.test(event.key)) {
         const index = Number.parseInt(event.key, 10) - 1;
         const buttons = Array.from($('choices').querySelectorAll('button'));
         const target = buttons[index];

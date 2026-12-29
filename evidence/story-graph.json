@@ -1,0 +1,256 @@
+{
+  "generatedAt": "2026-12-29T21:22:26.030Z",
+  "totals": {
+    "nodes": 22,
+    "endingNodes": 5,
+    "evidence": 6,
+    "statePathsExplored": 1342,
+    "reachableNodes": 22,
+    "reachableEndings": 5
+  },
+  "allNodesReachable": true,
+  "endingPaths": {
+    "E": [
+      {
+        "node": "arrival",
+        "choice": "refuse",
+        "to": "refuse"
+      },
+      {
+        "node": "refuse",
+        "choice": "refuse_hard",
+        "to": "ending_refuse"
+      },
+      {
+        "node": "ending_refuse",
+        "ending": "空箱"
+      }
+    ],
+    "B": [
+      {
+        "node": "arrival",
+        "choice": "verify",
+        "to": "verify_stub"
+      },
+      {
+        "node": "verify_stub",
+        "choice": "back",
+        "to": "desk"
+      },
+      {
+        "node": "desk",
+        "choice": "open_box",
+        "to": "open_box"
+      },
+      {
+        "node": "open_box",
+        "choice": "continue",
+        "to": "after_open"
+      },
+      {
+        "node": "after_open",
+        "choice": "decide",
+        "to": "decision"
+      },
+      {
+        "node": "decision",
+        "choice": "home",
+        "to": "ending_home"
+      },
+      {
+        "node": "ending_home",
+        "ending": "归航"
+      }
+    ],
+    "C": [
+      {
+        "node": "arrival",
+        "choice": "verify",
+        "to": "verify_stub"
+      },
+      {
+        "node": "verify_stub",
+        "choice": "back",
+        "to": "desk"
+      },
+      {
+        "node": "desk",
+        "choice": "open_box",
+        "to": "open_box"
+      },
+      {
+        "node": "open_box",
+        "choice": "continue",
+        "to": "after_open"
+      },
+      {
+        "node": "after_open",
+        "choice": "decide",
+        "to": "decision"
+      },
+      {
+        "node": "decision",
+        "choice": "seal",
+        "to": "ending_seal"
+      },
+      {
+        "node": "ending_seal",
+        "ending": "封存"
+      }
+    ],
+    "D": [
+      {
+        "node": "arrival",
+        "choice": "verify",
+        "to": "verify_stub"
+      },
+      {
+        "node": "verify_stub",
+        "choice": "back",
+        "to": "desk"
+      },
+      {
+        "node": "desk",
+        "choice": "open_box",
+        "to": "open_box"
+      },
+      {
+        "node": "open_box",
+        "choice": "continue",
+        "to": "after_open"
+      },
+      {
+        "node": "after_open",
+        "choice": "decide",
+        "to": "decision"
+      },
+      {
+        "node": "decision",
+        "choice": "silence",
+        "to": "ending_silence"
+      },
+      {
+        "node": "ending_silence",
+        "ending": "静默"
+      }
+    ],
+    "A": [
+      {
+        "node": "arrival",
+        "choice": "verify",
+        "to": "verify_stub"
+      },
+      {
+        "node": "verify_stub",
+        "choice": "back",
+        "to": "desk"
+      },
+      {
+        "node": "desk",
+        "choice": "open_box",
+        "to": "open_box"
+      },
+      {
+        "node": "open_box",
+        "choice": "continue",
+        "to": "after_open"
+      },
+      {
+        "node": "after_open",
+        "choice": "play_tape",
+        "to": "tape"
+      },
+      {
+        "node": "tape",
+        "choice": "back",
+        "to": "after_open"
+      },
+      {
+        "node": "after_open",
+        "choice": "visit_journalist",
+        "to": "journalist"
+      },
+      {
+        "node": "journalist",
+        "choice": "play_for_her",
+        "to": "journalist_tape"
+      },
+      {
+        "node": "journalist_tape",
+        "choice": "back",
+        "to": "after_open"
+      },
+      {
+        "node": "after_open",
+        "choice": "decide",
+        "to": "decision"
+      },
+      {
+        "node": "decision",
+        "choice": "truth",
+        "to": "ending_truth"
+      },
+      {
+        "node": "ending_truth",
+        "ending": "潮水会记得"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "start node exists",
+      "ok": true,
+      "detail": "arrival"
+    },
+    {
+      "name": "six evidence records exist",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "five ending nodes exist",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "every ending is reachable",
+      "ok": true,
+      "detail": "A, B, C, D, E"
+    },
+    {
+      "name": "every node is reachable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all choice targets exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all evidence references exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "choice ids are unique inside each node",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node and evidence fields are complete",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "truth ending witness uses the tape and the journalist",
+      "ok": true,
+      "detail": "verify > back > open_box > continue > play_tape > back > visit_journalist > play_for_her > back > decide > truth > ending_truth"
+    },
+    {
+      "name": "truth ending witness keeps six evidence items",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

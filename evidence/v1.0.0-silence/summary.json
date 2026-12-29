@@ -1,0 +1,136 @@
+{
+  "label": "v1.0.0-silence",
+  "route": "silence",
+  "requested": {
+    "dwellMs": 1400,
+    "timeoutSeconds": 120,
+    "doubleGapMs": null
+  },
+  "version": "v1.0.0",
+  "finalState": {
+    "version": "v1.0.0",
+    "phase": "ending",
+    "scene": "ending_silence",
+    "act": null,
+    "sceneTitle": null,
+    "ending": {
+      "code": "D",
+      "title": "静默",
+      "note": "记录从柜子里消失，你留了下来。"
+    },
+    "endingTitle": "静默",
+    "evidence": [
+      "stub",
+      "log",
+      "manifest",
+      "tape",
+      "photo",
+      "key"
+    ],
+    "evidenceCount": 6,
+    "flags": {
+      "stubVerified": true,
+      "opened": true,
+      "readManifest": true
+    },
+    "choices": [],
+    "choiceIds": [],
+    "inputs": 7,
+    "historyCount": 7,
+    "startedAt": 1798579051425,
+    "endedAt": 1798579060922,
+    "elapsedMs": 9497,
+    "lastAction": {
+      "n": 7,
+      "id": "silence",
+      "from": "decision",
+      "to": "ending_silence",
+      "at": 1798579060922
+    },
+    "textDigest": "db702022",
+    "textLength": 242,
+    "at": "2026-12-29T21:17:42.416Z"
+  },
+  "bugProof": null,
+  "counts": {
+    "frames": 51,
+    "inputs": 7,
+    "stateSnapshots": 81,
+    "choices": 6
+  },
+  "video": {
+    "file": "trajectory.mp4",
+    "timingSource": "screencast.metadata.timestamp",
+    "startEpochMs": 1798579051303,
+    "endEpochMs": 1798579063536,
+    "durationSeconds": 12.233,
+    "encoding": {
+      "encoded": true,
+      "outputFrames": 367,
+      "nominalDurationSeconds": 12.233,
+      "command": "ffmpeg -y -r 30 -f concat -safe 0 -i frames.concat.txt -vf \"format=yuv420p\" -c:v libx264 -preset veryfast -crf 23 -movflags +faststart trajectory.mp4"
+    }
+  },
+  "alignment": {
+    "note": "timeline.jsonl 中 input 的 wallMs 与视频帧元数据使用同一台机器的 wall clock；inputVideoOffsets 给出每个输入相对视频首帧的秒数。",
+    "inputVideoOffsets": [
+      {
+        "n": 1,
+        "intent": "start",
+        "choice": "start",
+        "videoOffsetSeconds": 0.1
+      },
+      {
+        "n": 2,
+        "intent": "verify",
+        "choice": "verify",
+        "videoOffsetSeconds": 1.149
+      },
+      {
+        "n": 3,
+        "intent": "back",
+        "choice": "back",
+        "videoOffsetSeconds": 2.976
+      },
+      {
+        "n": 4,
+        "intent": "open_box",
+        "choice": "open_box",
+        "videoOffsetSeconds": 4.587
+      },
+      {
+        "n": 5,
+        "intent": "continue",
+        "choice": "continue",
+        "videoOffsetSeconds": 6.191
+      },
+      {
+        "n": 6,
+        "intent": "decide",
+        "choice": "decide",
+        "videoOffsetSeconds": 7.976
+      },
+      {
+        "n": 7,
+        "intent": "silence",
+        "choice": "silence",
+        "videoOffsetSeconds": 9.607
+      }
+    ]
+  },
+  "consoleErrors": [],
+  "abortReason": null,
+  "artifacts": {
+    "video": "trajectory.mp4",
+    "timeline": "timeline.jsonl",
+    "summary": "summary.json",
+    "framesDir": "frames/",
+    "framesMetadata": "frames.json",
+    "screenshots": [
+      "menu.png",
+      "step-verify.png",
+      "step-after-open.png",
+      "ending-D.png"
+    ]
+  }
+}

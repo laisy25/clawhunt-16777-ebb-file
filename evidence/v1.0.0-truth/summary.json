@@ -1,0 +1,202 @@
+{
+  "label": "v1.0.0-truth",
+  "route": "truth",
+  "requested": {
+    "dwellMs": 1400,
+    "timeoutSeconds": 120,
+    "doubleGapMs": null
+  },
+  "version": "v1.0.0",
+  "finalState": {
+    "version": "v1.0.0",
+    "phase": "ending",
+    "scene": "ending_truth",
+    "act": null,
+    "sceneTitle": null,
+    "ending": {
+      "code": "A",
+      "title": "潮水会记得",
+      "note": "证物链完整，记录被留了下来。"
+    },
+    "endingTitle": "潮水会记得",
+    "evidence": [
+      "stub",
+      "log",
+      "manifest",
+      "tape",
+      "photo",
+      "key"
+    ],
+    "evidenceCount": 6,
+    "flags": {
+      "stubVerified": true,
+      "opened": true,
+      "readManifest": true,
+      "heardTape": true,
+      "seenPhoto": true,
+      "phoneDone": true,
+      "zhouWarned": true,
+      "journalistInformed": true,
+      "journalistDone": true
+    },
+    "choices": [],
+    "choiceIds": [],
+    "inputs": 17,
+    "historyCount": 17,
+    "startedAt": 1798579006668,
+    "endedAt": 1798579032196,
+    "elapsedMs": 25528,
+    "lastAction": {
+      "n": 17,
+      "id": "truth",
+      "from": "decision",
+      "to": "ending_truth",
+      "at": 1798579032196
+    },
+    "textDigest": "e34f9771",
+    "textLength": 341,
+    "at": "2026-12-29T21:17:13.692Z"
+  },
+  "bugProof": null,
+  "counts": {
+    "frames": 65,
+    "inputs": 17,
+    "stateSnapshots": 185,
+    "choices": 16
+  },
+  "video": {
+    "file": "trajectory.mp4",
+    "timingSource": "screencast.metadata.timestamp",
+    "startEpochMs": 1798579006589,
+    "endEpochMs": 1798579034804,
+    "durationSeconds": 28.215,
+    "encoding": {
+      "encoded": true,
+      "outputFrames": 846,
+      "nominalDurationSeconds": 28.2,
+      "command": "ffmpeg -y -r 30 -f concat -safe 0 -i frames.concat.txt -vf \"format=yuv420p\" -c:v libx264 -preset veryfast -crf 23 -movflags +faststart trajectory.mp4"
+    }
+  },
+  "alignment": {
+    "note": "timeline.jsonl 中 input 的 wallMs 与视频帧元数据使用同一台机器的 wall clock；inputVideoOffsets 给出每个输入相对视频首帧的秒数。",
+    "inputVideoOffsets": [
+      {
+        "n": 1,
+        "intent": "start",
+        "choice": "start",
+        "videoOffsetSeconds": 0.073
+      },
+      {
+        "n": 2,
+        "intent": "verify",
+        "choice": "verify",
+        "videoOffsetSeconds": 1.121
+      },
+      {
+        "n": 3,
+        "intent": "back",
+        "choice": "back",
+        "videoOffsetSeconds": 2.935
+      },
+      {
+        "n": 4,
+        "intent": "open_box",
+        "choice": "open_box",
+        "videoOffsetSeconds": 4.538
+      },
+      {
+        "n": 5,
+        "intent": "continue",
+        "choice": "continue",
+        "videoOffsetSeconds": 6.136
+      },
+      {
+        "n": 6,
+        "intent": "play_tape",
+        "choice": "play_tape",
+        "videoOffsetSeconds": 7.935
+      },
+      {
+        "n": 7,
+        "intent": "back",
+        "choice": "back",
+        "videoOffsetSeconds": 9.547
+      },
+      {
+        "n": 8,
+        "intent": "inspect_photo",
+        "choice": "inspect_photo",
+        "videoOffsetSeconds": 11.164
+      },
+      {
+        "n": 9,
+        "intent": "back",
+        "choice": "back",
+        "videoOffsetSeconds": 12.793
+      },
+      {
+        "n": 10,
+        "intent": "answer_phone",
+        "choice": "answer_phone",
+        "videoOffsetSeconds": 14.384
+      },
+      {
+        "n": 11,
+        "intent": "confront_tape",
+        "choice": "confront_tape",
+        "videoOffsetSeconds": 16.001
+      },
+      {
+        "n": 12,
+        "intent": "back",
+        "choice": "back",
+        "videoOffsetSeconds": 17.593
+      },
+      {
+        "n": 13,
+        "intent": "visit_journalist",
+        "choice": "visit_journalist",
+        "videoOffsetSeconds": 19.191
+      },
+      {
+        "n": 14,
+        "intent": "play_for_her",
+        "choice": "play_for_her",
+        "videoOffsetSeconds": 20.808
+      },
+      {
+        "n": 15,
+        "intent": "back",
+        "choice": "back",
+        "videoOffsetSeconds": 22.404
+      },
+      {
+        "n": 16,
+        "intent": "decide",
+        "choice": "decide",
+        "videoOffsetSeconds": 24.004
+      },
+      {
+        "n": 17,
+        "intent": "truth",
+        "choice": "truth",
+        "videoOffsetSeconds": 25.603
+      }
+    ]
+  },
+  "consoleErrors": [],
+  "abortReason": null,
+  "artifacts": {
+    "video": "trajectory.mp4",
+    "timeline": "timeline.jsonl",
+    "summary": "summary.json",
+    "framesDir": "frames/",
+    "framesMetadata": "frames.json",
+    "screenshots": [
+      "menu.png",
+      "step-verify.png",
+      "step-after-open.png",
+      "ending-A.png"
+    ]
+  }
+}

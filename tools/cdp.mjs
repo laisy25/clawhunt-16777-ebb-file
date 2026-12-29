@@ -277,6 +277,16 @@ export async function mouseClick(client, x, y) {
 }
 
 export async function elementCenter(client, selector) {
+  await evaluate(
+    client,
+    `(() => {
+      const el = document.querySelector(${JSON.stringify(selector)});
+      if (el && typeof el.scrollIntoView === 'function') {
+        el.scrollIntoView({ block: 'center', inline: 'nearest' });
+      }
+    })()`
+  );
+  await sleep(90);
   const box = await evaluate(
     client,
     `(() => {

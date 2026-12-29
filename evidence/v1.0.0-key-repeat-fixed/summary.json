@@ -1,0 +1,532 @@
+{
+  "label": "v1.0.0-key-repeat-fixed",
+  "route": "bug",
+  "requested": {
+    "dwellMs": 900,
+    "timeoutSeconds": 60,
+    "doubleGapMs": 120
+  },
+  "version": "v1.0.0",
+  "finalState": {
+    "version": "v1.0.0",
+    "phase": "playing",
+    "scene": "open_box",
+    "act": "第二幕",
+    "sceneTitle": "空箱不空",
+    "ending": null,
+    "endingTitle": null,
+    "evidence": [
+      "stub",
+      "log",
+      "manifest",
+      "tape",
+      "photo",
+      "key"
+    ],
+    "evidenceCount": 6,
+    "flags": {
+      "stubVerified": true,
+      "opened": true,
+      "readManifest": true
+    },
+    "choices": [
+      {
+        "id": "continue",
+        "label": "把箱子转向灯下，看看还有什么",
+        "available": true,
+        "hint": null
+      }
+    ],
+    "choiceIds": [
+      "continue"
+    ],
+    "inputs": 4,
+    "historyCount": 4,
+    "startedAt": 1798578987099,
+    "endedAt": null,
+    "elapsedMs": 3505,
+    "lastAction": {
+      "n": 4,
+      "id": "open_box",
+      "from": "desk",
+      "to": "open_box",
+      "at": 1798578990039
+    },
+    "textDigest": "9d2bc5f5",
+    "textLength": 214,
+    "at": "2026-12-29T21:16:30.604Z"
+  },
+  "bugProof": {
+    "before": {
+      "version": "v1.0.0",
+      "phase": "playing",
+      "scene": "desk",
+      "act": "第一幕",
+      "sceneTitle": "登记台后面",
+      "ending": null,
+      "endingTitle": null,
+      "evidence": [
+        "stub",
+        "log"
+      ],
+      "evidenceCount": 2,
+      "flags": {
+        "stubVerified": true
+      },
+      "choices": [
+        {
+          "id": "open_box",
+          "label": "撕开封条，打开 17 号箱",
+          "available": true,
+          "hint": null
+        },
+        {
+          "id": "ask_name",
+          "label": "问她为什么现在才来",
+          "available": true,
+          "hint": null
+        },
+        {
+          "id": "ask_zhou",
+          "label": "问周既明是谁",
+          "available": true,
+          "hint": null
+        },
+        {
+          "id": "refuse",
+          "label": "请她离开",
+          "available": true,
+          "hint": null
+        }
+      ],
+      "choiceIds": [
+        "open_box",
+        "ask_name",
+        "ask_zhou",
+        "refuse"
+      ],
+      "inputs": 3,
+      "historyCount": 3,
+      "startedAt": 1798578987099,
+      "endedAt": null,
+      "elapsedMs": 2939,
+      "lastAction": {
+        "n": 3,
+        "id": "back",
+        "from": "verify_stub",
+        "to": "desk",
+        "at": 1798578989037
+      },
+      "textDigest": "57bffc09",
+      "textLength": 70,
+      "at": "2026-12-29T21:16:30.038Z"
+    },
+    "afterFirst": {
+      "version": "v1.0.0",
+      "phase": "playing",
+      "scene": "open_box",
+      "act": "第二幕",
+      "sceneTitle": "空箱不空",
+      "ending": null,
+      "endingTitle": null,
+      "evidence": [
+        "stub",
+        "log",
+        "manifest",
+        "tape",
+        "photo",
+        "key"
+      ],
+      "evidenceCount": 6,
+      "flags": {
+        "stubVerified": true,
+        "opened": true,
+        "readManifest": true
+      },
+      "choices": [
+        {
+          "id": "continue",
+          "label": "把箱子转向灯下，看看还有什么",
+          "available": true,
+          "hint": null
+        }
+      ],
+      "choiceIds": [
+        "continue"
+      ],
+      "inputs": 4,
+      "historyCount": 4,
+      "startedAt": 1798578987099,
+      "endedAt": null,
+      "elapsedMs": 3044,
+      "lastAction": {
+        "n": 4,
+        "id": "open_box",
+        "from": "desk",
+        "to": "open_box",
+        "at": 1798578990039
+      },
+      "textDigest": "9d2bc5f5",
+      "textLength": 214,
+      "at": "2026-12-29T21:16:30.143Z"
+    },
+    "afterSecond": {
+      "version": "v1.0.0",
+      "phase": "playing",
+      "scene": "open_box",
+      "act": "第二幕",
+      "sceneTitle": "空箱不空",
+      "ending": null,
+      "endingTitle": null,
+      "evidence": [
+        "stub",
+        "log",
+        "manifest",
+        "tape",
+        "photo",
+        "key"
+      ],
+      "evidenceCount": 6,
+      "flags": {
+        "stubVerified": true,
+        "opened": true,
+        "readManifest": true
+      },
+      "choices": [
+        {
+          "id": "continue",
+          "label": "把箱子转向灯下，看看还有什么",
+          "available": true,
+          "hint": null
+        }
+      ],
+      "choiceIds": [
+        "continue"
+      ],
+      "inputs": 4,
+      "historyCount": 4,
+      "startedAt": 1798578987099,
+      "endedAt": null,
+      "elapsedMs": 3505,
+      "lastAction": {
+        "n": 4,
+        "id": "open_box",
+        "from": "desk",
+        "to": "open_box",
+        "at": 1798578990039
+      },
+      "textDigest": "9d2bc5f5",
+      "textLength": 214,
+      "at": "2026-12-29T21:16:30.604Z"
+    },
+    "firstEntry": {
+      "type": "input",
+      "n": 4,
+      "wallMs": 1798578990038,
+      "action": "key",
+      "key": "1",
+      "intent": "key-repeat-first",
+      "choice": "open_box",
+      "before": {
+        "version": "v1.0.0",
+        "phase": "playing",
+        "scene": "desk",
+        "act": "第一幕",
+        "sceneTitle": "登记台后面",
+        "ending": null,
+        "endingTitle": null,
+        "evidence": [
+          "stub",
+          "log"
+        ],
+        "evidenceCount": 2,
+        "flags": {
+          "stubVerified": true
+        },
+        "choices": [
+          {
+            "id": "open_box",
+            "label": "撕开封条，打开 17 号箱",
+            "available": true,
+            "hint": null
+          },
+          {
+            "id": "ask_name",
+            "label": "问她为什么现在才来",
+            "available": true,
+            "hint": null
+          },
+          {
+            "id": "ask_zhou",
+            "label": "问周既明是谁",
+            "available": true,
+            "hint": null
+          },
+          {
+            "id": "refuse",
+            "label": "请她离开",
+            "available": true,
+            "hint": null
+          }
+        ],
+        "choiceIds": [
+          "open_box",
+          "ask_name",
+          "ask_zhou",
+          "refuse"
+        ],
+        "inputs": 3,
+        "historyCount": 3,
+        "startedAt": 1798578987099,
+        "endedAt": null,
+        "elapsedMs": 2939,
+        "lastAction": {
+          "n": 3,
+          "id": "back",
+          "from": "verify_stub",
+          "to": "desk",
+          "at": 1798578989037
+        },
+        "textDigest": "57bffc09",
+        "textLength": 70,
+        "at": "2026-12-29T21:16:30.038Z"
+      },
+      "after": {
+        "version": "v1.0.0",
+        "phase": "playing",
+        "scene": "open_box",
+        "act": "第二幕",
+        "sceneTitle": "空箱不空",
+        "ending": null,
+        "endingTitle": null,
+        "evidence": [
+          "stub",
+          "log",
+          "manifest",
+          "tape",
+          "photo",
+          "key"
+        ],
+        "evidenceCount": 6,
+        "flags": {
+          "stubVerified": true,
+          "opened": true,
+          "readManifest": true
+        },
+        "choices": [
+          {
+            "id": "continue",
+            "label": "把箱子转向灯下，看看还有什么",
+            "available": true,
+            "hint": null
+          }
+        ],
+        "choiceIds": [
+          "continue"
+        ],
+        "inputs": 4,
+        "historyCount": 4,
+        "startedAt": 1798578987099,
+        "endedAt": null,
+        "elapsedMs": 3044,
+        "lastAction": {
+          "n": 4,
+          "id": "open_box",
+          "from": "desk",
+          "to": "open_box",
+          "at": 1798578990039
+        },
+        "textDigest": "9d2bc5f5",
+        "textLength": 214,
+        "at": "2026-12-29T21:16:30.143Z"
+      }
+    },
+    "secondEntry": {
+      "type": "input",
+      "n": 5,
+      "wallMs": 1798578990279,
+      "action": "key",
+      "key": "1",
+      "intent": "key-repeat-second",
+      "choice": "open_box",
+      "before": {
+        "version": "v1.0.0",
+        "phase": "playing",
+        "scene": "open_box",
+        "act": "第二幕",
+        "sceneTitle": "空箱不空",
+        "ending": null,
+        "endingTitle": null,
+        "evidence": [
+          "stub",
+          "log",
+          "manifest",
+          "tape",
+          "photo",
+          "key"
+        ],
+        "evidenceCount": 6,
+        "flags": {
+          "stubVerified": true,
+          "opened": true,
+          "readManifest": true
+        },
+        "choices": [
+          {
+            "id": "continue",
+            "label": "把箱子转向灯下，看看还有什么",
+            "available": true,
+            "hint": null
+          }
+        ],
+        "choiceIds": [
+          "continue"
+        ],
+        "inputs": 4,
+        "historyCount": 4,
+        "startedAt": 1798578987099,
+        "endedAt": null,
+        "elapsedMs": 3044,
+        "lastAction": {
+          "n": 4,
+          "id": "open_box",
+          "from": "desk",
+          "to": "open_box",
+          "at": 1798578990039
+        },
+        "textDigest": "9d2bc5f5",
+        "textLength": 214,
+        "at": "2026-12-29T21:16:30.143Z"
+      },
+      "after": {
+        "version": "v1.0.0",
+        "phase": "playing",
+        "scene": "open_box",
+        "act": "第二幕",
+        "sceneTitle": "空箱不空",
+        "ending": null,
+        "endingTitle": null,
+        "evidence": [
+          "stub",
+          "log",
+          "manifest",
+          "tape",
+          "photo",
+          "key"
+        ],
+        "evidenceCount": 6,
+        "flags": {
+          "stubVerified": true,
+          "opened": true,
+          "readManifest": true
+        },
+        "choices": [
+          {
+            "id": "continue",
+            "label": "把箱子转向灯下，看看还有什么",
+            "available": true,
+            "hint": null
+          }
+        ],
+        "choiceIds": [
+          "continue"
+        ],
+        "inputs": 4,
+        "historyCount": 4,
+        "startedAt": 1798578987099,
+        "endedAt": null,
+        "elapsedMs": 3505,
+        "lastAction": {
+          "n": 4,
+          "id": "open_box",
+          "from": "desk",
+          "to": "open_box",
+          "at": 1798578990039
+        },
+        "textDigest": "9d2bc5f5",
+        "textLength": 214,
+        "at": "2026-12-29T21:16:30.604Z"
+      }
+    },
+    "gapMs": 241,
+    "proof": {
+      "route": "bug",
+      "expectedScene": "open_box",
+      "afterFirstScene": "open_box",
+      "afterSecondScene": "open_box",
+      "afterFirstInputs": 4,
+      "afterSecondInputs": 4,
+      "secondAction": "open_box",
+      "secondKeyGapMs": 241,
+      "secondKeyTarget": "desk",
+      "repeatedKeySkippedScene": false
+    }
+  },
+  "counts": {
+    "frames": 13,
+    "inputs": 5,
+    "stateSnapshots": 35,
+    "choices": 4
+  },
+  "video": {
+    "file": "trajectory.mp4",
+    "timingSource": "screencast.metadata.timestamp",
+    "startEpochMs": 1798578986990,
+    "endEpochMs": 1798578990073,
+    "durationSeconds": 3.083,
+    "encoding": {
+      "encoded": true,
+      "outputFrames": 92,
+      "nominalDurationSeconds": 3.067,
+      "command": "ffmpeg -y -r 30 -f concat -safe 0 -i frames.concat.txt -vf \"format=yuv420p\" -c:v libx264 -preset veryfast -crf 23 -movflags +faststart trajectory.mp4"
+    }
+  },
+  "alignment": {
+    "note": "timeline.jsonl 中 input 的 wallMs 与视频帧元数据使用同一台机器的 wall clock；inputVideoOffsets 给出每个输入相对视频首帧的秒数。",
+    "inputVideoOffsets": [
+      {
+        "n": 1,
+        "intent": "start",
+        "choice": "start",
+        "videoOffsetSeconds": 0.103
+      },
+      {
+        "n": 2,
+        "intent": "verify",
+        "choice": "verify",
+        "videoOffsetSeconds": 0.909
+      },
+      {
+        "n": 3,
+        "intent": "back",
+        "choice": "back",
+        "videoOffsetSeconds": 2.042
+      },
+      {
+        "n": 4,
+        "intent": "key-repeat-first",
+        "choice": "open_box",
+        "videoOffsetSeconds": 3.048
+      },
+      {
+        "n": 5,
+        "intent": "key-repeat-second",
+        "choice": "open_box",
+        "videoOffsetSeconds": 3.289
+      }
+    ]
+  },
+  "consoleErrors": [],
+  "abortReason": null,
+  "artifacts": {
+    "video": "trajectory.mp4",
+    "timeline": "timeline.jsonl",
+    "summary": "summary.json",
+    "framesDir": "frames/",
+    "framesMetadata": "frames.json",
+    "screenshots": [
+      "menu.png",
+      "final.png"
+    ]
+  }
+}

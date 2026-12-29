@@ -1,0 +1,616 @@
+{
+  "label": "v0.9.0-key-repeat-bug",
+  "route": "bug",
+  "requested": {
+    "dwellMs": 900,
+    "timeoutSeconds": 60,
+    "doubleGapMs": 120
+  },
+  "version": "v0.9.0",
+  "finalState": {
+    "version": "v0.9.0",
+    "phase": "playing",
+    "scene": "after_open",
+    "act": "第二幕",
+    "sceneTitle": "三样东西",
+    "ending": null,
+    "endingTitle": null,
+    "evidence": [
+      "stub",
+      "log",
+      "manifest",
+      "tape",
+      "photo",
+      "key"
+    ],
+    "evidenceCount": 6,
+    "flags": {
+      "stubVerified": true,
+      "opened": true,
+      "readManifest": true
+    },
+    "choices": [
+      {
+        "id": "play_tape",
+        "label": "播放磁带",
+        "available": true,
+        "hint": null
+      },
+      {
+        "id": "inspect_photo",
+        "label": "看合影和铜钥匙",
+        "available": true,
+        "hint": null
+      },
+      {
+        "id": "answer_phone",
+        "label": "接起电话",
+        "available": true,
+        "hint": null
+      },
+      {
+        "id": "visit_journalist",
+        "label": "去后门看看",
+        "available": true,
+        "hint": null
+      },
+      {
+        "id": "decide",
+        "label": "合上箱子，做决定",
+        "available": true,
+        "hint": null
+      }
+    ],
+    "choiceIds": [
+      "play_tape",
+      "inspect_photo",
+      "answer_phone",
+      "visit_journalist",
+      "decide"
+    ],
+    "inputs": 5,
+    "historyCount": 5,
+    "startedAt": 1798578610040,
+    "endedAt": null,
+    "elapsedMs": 3285,
+    "lastAction": {
+      "n": 5,
+      "id": "continue",
+      "from": "open_box",
+      "to": "after_open",
+      "at": 1798578612983
+    },
+    "textDigest": "081d7a36",
+    "textLength": 68,
+    "at": "2026-12-29T21:10:13.325Z"
+  },
+  "bugProof": {
+    "before": {
+      "version": "v0.9.0",
+      "phase": "playing",
+      "scene": "desk",
+      "act": "第一幕",
+      "sceneTitle": "登记台后面",
+      "ending": null,
+      "endingTitle": null,
+      "evidence": [
+        "stub",
+        "log"
+      ],
+      "evidenceCount": 2,
+      "flags": {
+        "stubVerified": true
+      },
+      "choices": [
+        {
+          "id": "open_box",
+          "label": "撕开封条，打开 17 号箱",
+          "available": true,
+          "hint": null
+        },
+        {
+          "id": "ask_name",
+          "label": "问她为什么现在才来",
+          "available": true,
+          "hint": null
+        },
+        {
+          "id": "ask_zhou",
+          "label": "问周既明是谁",
+          "available": true,
+          "hint": null
+        },
+        {
+          "id": "refuse",
+          "label": "请她离开",
+          "available": true,
+          "hint": null
+        }
+      ],
+      "choiceIds": [
+        "open_box",
+        "ask_name",
+        "ask_zhou",
+        "refuse"
+      ],
+      "inputs": 3,
+      "historyCount": 3,
+      "startedAt": 1798578610040,
+      "endedAt": null,
+      "elapsedMs": 2712,
+      "lastAction": {
+        "n": 3,
+        "id": "back",
+        "from": "verify_stub",
+        "to": "desk",
+        "at": 1798578611752
+      },
+      "textDigest": "57bffc09",
+      "textLength": 70,
+      "at": "2026-12-29T21:10:12.752Z"
+    },
+    "afterFirst": {
+      "version": "v0.9.0",
+      "phase": "playing",
+      "scene": "open_box",
+      "act": "第二幕",
+      "sceneTitle": "空箱不空",
+      "ending": null,
+      "endingTitle": null,
+      "evidence": [
+        "stub",
+        "log",
+        "manifest",
+        "tape",
+        "photo",
+        "key"
+      ],
+      "evidenceCount": 6,
+      "flags": {
+        "stubVerified": true,
+        "opened": true,
+        "readManifest": true
+      },
+      "choices": [
+        {
+          "id": "continue",
+          "label": "把箱子转向灯下，看看还有什么",
+          "available": true,
+          "hint": null
+        }
+      ],
+      "choiceIds": [
+        "continue"
+      ],
+      "inputs": 4,
+      "historyCount": 4,
+      "startedAt": 1798578610040,
+      "endedAt": null,
+      "elapsedMs": 2812,
+      "lastAction": {
+        "n": 4,
+        "id": "open_box",
+        "from": "desk",
+        "to": "open_box",
+        "at": 1798578612754
+      },
+      "textDigest": "9d2bc5f5",
+      "textLength": 214,
+      "at": "2026-12-29T21:10:12.852Z"
+    },
+    "afterSecond": {
+      "version": "v0.9.0",
+      "phase": "playing",
+      "scene": "after_open",
+      "act": "第二幕",
+      "sceneTitle": "三样东西",
+      "ending": null,
+      "endingTitle": null,
+      "evidence": [
+        "stub",
+        "log",
+        "manifest",
+        "tape",
+        "photo",
+        "key"
+      ],
+      "evidenceCount": 6,
+      "flags": {
+        "stubVerified": true,
+        "opened": true,
+        "readManifest": true
+      },
+      "choices": [
+        {
+          "id": "play_tape",
+          "label": "播放磁带",
+          "available": true,
+          "hint": null
+        },
+        {
+          "id": "inspect_photo",
+          "label": "看合影和铜钥匙",
+          "available": true,
+          "hint": null
+        },
+        {
+          "id": "answer_phone",
+          "label": "接起电话",
+          "available": true,
+          "hint": null
+        },
+        {
+          "id": "visit_journalist",
+          "label": "去后门看看",
+          "available": true,
+          "hint": null
+        },
+        {
+          "id": "decide",
+          "label": "合上箱子，做决定",
+          "available": true,
+          "hint": null
+        }
+      ],
+      "choiceIds": [
+        "play_tape",
+        "inspect_photo",
+        "answer_phone",
+        "visit_journalist",
+        "decide"
+      ],
+      "inputs": 5,
+      "historyCount": 5,
+      "startedAt": 1798578610040,
+      "endedAt": null,
+      "elapsedMs": 3285,
+      "lastAction": {
+        "n": 5,
+        "id": "continue",
+        "from": "open_box",
+        "to": "after_open",
+        "at": 1798578612983
+      },
+      "textDigest": "081d7a36",
+      "textLength": 68,
+      "at": "2026-12-29T21:10:13.325Z"
+    },
+    "firstEntry": {
+      "type": "input",
+      "n": 4,
+      "wallMs": 1798578612752,
+      "action": "key",
+      "key": "1",
+      "intent": "key-repeat-first",
+      "choice": "open_box",
+      "before": {
+        "version": "v0.9.0",
+        "phase": "playing",
+        "scene": "desk",
+        "act": "第一幕",
+        "sceneTitle": "登记台后面",
+        "ending": null,
+        "endingTitle": null,
+        "evidence": [
+          "stub",
+          "log"
+        ],
+        "evidenceCount": 2,
+        "flags": {
+          "stubVerified": true
+        },
+        "choices": [
+          {
+            "id": "open_box",
+            "label": "撕开封条，打开 17 号箱",
+            "available": true,
+            "hint": null
+          },
+          {
+            "id": "ask_name",
+            "label": "问她为什么现在才来",
+            "available": true,
+            "hint": null
+          },
+          {
+            "id": "ask_zhou",
+            "label": "问周既明是谁",
+            "available": true,
+            "hint": null
+          },
+          {
+            "id": "refuse",
+            "label": "请她离开",
+            "available": true,
+            "hint": null
+          }
+        ],
+        "choiceIds": [
+          "open_box",
+          "ask_name",
+          "ask_zhou",
+          "refuse"
+        ],
+        "inputs": 3,
+        "historyCount": 3,
+        "startedAt": 1798578610040,
+        "endedAt": null,
+        "elapsedMs": 2712,
+        "lastAction": {
+          "n": 3,
+          "id": "back",
+          "from": "verify_stub",
+          "to": "desk",
+          "at": 1798578611752
+        },
+        "textDigest": "57bffc09",
+        "textLength": 70,
+        "at": "2026-12-29T21:10:12.752Z"
+      },
+      "after": {
+        "version": "v0.9.0",
+        "phase": "playing",
+        "scene": "open_box",
+        "act": "第二幕",
+        "sceneTitle": "空箱不空",
+        "ending": null,
+        "endingTitle": null,
+        "evidence": [
+          "stub",
+          "log",
+          "manifest",
+          "tape",
+          "photo",
+          "key"
+        ],
+        "evidenceCount": 6,
+        "flags": {
+          "stubVerified": true,
+          "opened": true,
+          "readManifest": true
+        },
+        "choices": [
+          {
+            "id": "continue",
+            "label": "把箱子转向灯下，看看还有什么",
+            "available": true,
+            "hint": null
+          }
+        ],
+        "choiceIds": [
+          "continue"
+        ],
+        "inputs": 4,
+        "historyCount": 4,
+        "startedAt": 1798578610040,
+        "endedAt": null,
+        "elapsedMs": 2812,
+        "lastAction": {
+          "n": 4,
+          "id": "open_box",
+          "from": "desk",
+          "to": "open_box",
+          "at": 1798578612754
+        },
+        "textDigest": "9d2bc5f5",
+        "textLength": 214,
+        "at": "2026-12-29T21:10:12.852Z"
+      }
+    },
+    "secondEntry": {
+      "type": "input",
+      "n": 5,
+      "wallMs": 1798578612982,
+      "action": "key",
+      "key": "1",
+      "intent": "key-repeat-second",
+      "choice": "open_box",
+      "before": {
+        "version": "v0.9.0",
+        "phase": "playing",
+        "scene": "open_box",
+        "act": "第二幕",
+        "sceneTitle": "空箱不空",
+        "ending": null,
+        "endingTitle": null,
+        "evidence": [
+          "stub",
+          "log",
+          "manifest",
+          "tape",
+          "photo",
+          "key"
+        ],
+        "evidenceCount": 6,
+        "flags": {
+          "stubVerified": true,
+          "opened": true,
+          "readManifest": true
+        },
+        "choices": [
+          {
+            "id": "continue",
+            "label": "把箱子转向灯下，看看还有什么",
+            "available": true,
+            "hint": null
+          }
+        ],
+        "choiceIds": [
+          "continue"
+        ],
+        "inputs": 4,
+        "historyCount": 4,
+        "startedAt": 1798578610040,
+        "endedAt": null,
+        "elapsedMs": 2812,
+        "lastAction": {
+          "n": 4,
+          "id": "open_box",
+          "from": "desk",
+          "to": "open_box",
+          "at": 1798578612754
+        },
+        "textDigest": "9d2bc5f5",
+        "textLength": 214,
+        "at": "2026-12-29T21:10:12.852Z"
+      },
+      "after": {
+        "version": "v0.9.0",
+        "phase": "playing",
+        "scene": "after_open",
+        "act": "第二幕",
+        "sceneTitle": "三样东西",
+        "ending": null,
+        "endingTitle": null,
+        "evidence": [
+          "stub",
+          "log",
+          "manifest",
+          "tape",
+          "photo",
+          "key"
+        ],
+        "evidenceCount": 6,
+        "flags": {
+          "stubVerified": true,
+          "opened": true,
+          "readManifest": true
+        },
+        "choices": [
+          {
+            "id": "play_tape",
+            "label": "播放磁带",
+            "available": true,
+            "hint": null
+          },
+          {
+            "id": "inspect_photo",
+            "label": "看合影和铜钥匙",
+            "available": true,
+            "hint": null
+          },
+          {
+            "id": "answer_phone",
+            "label": "接起电话",
+            "available": true,
+            "hint": null
+          },
+          {
+            "id": "visit_journalist",
+            "label": "去后门看看",
+            "available": true,
+            "hint": null
+          },
+          {
+            "id": "decide",
+            "label": "合上箱子，做决定",
+            "available": true,
+            "hint": null
+          }
+        ],
+        "choiceIds": [
+          "play_tape",
+          "inspect_photo",
+          "answer_phone",
+          "visit_journalist",
+          "decide"
+        ],
+        "inputs": 5,
+        "historyCount": 5,
+        "startedAt": 1798578610040,
+        "endedAt": null,
+        "elapsedMs": 3285,
+        "lastAction": {
+          "n": 5,
+          "id": "continue",
+          "from": "open_box",
+          "to": "after_open",
+          "at": 1798578612983
+        },
+        "textDigest": "081d7a36",
+        "textLength": 68,
+        "at": "2026-12-29T21:10:13.325Z"
+      }
+    },
+    "gapMs": 230,
+    "proof": {
+      "route": "bug",
+      "expectedScene": "open_box",
+      "afterFirstScene": "open_box",
+      "afterSecondScene": "after_open",
+      "afterFirstInputs": 4,
+      "afterSecondInputs": 5,
+      "secondAction": "continue",
+      "secondKeyGapMs": 230,
+      "secondKeyTarget": "open_box",
+      "repeatedKeySkippedScene": true
+    }
+  },
+  "counts": {
+    "frames": 16,
+    "inputs": 5,
+    "stateSnapshots": 33,
+    "choices": 4
+  },
+  "video": {
+    "file": "trajectory.mp4",
+    "timingSource": "screencast.metadata.timestamp",
+    "startEpochMs": 1798578610046,
+    "endEpochMs": 1798578613179,
+    "durationSeconds": 3.133,
+    "encoding": {
+      "encoded": true,
+      "outputFrames": 94,
+      "nominalDurationSeconds": 3.133,
+      "command": "ffmpeg -y -r 30 -f concat -safe 0 -i frames.concat.txt -vf \"format=yuv420p\" -c:v libx264 -preset veryfast -crf 23 -movflags +faststart trajectory.mp4"
+    }
+  },
+  "alignment": {
+    "note": "timeline.jsonl 中 input 的 wallMs 与视频帧元数据使用同一台机器的 wall clock；inputVideoOffsets 给出每个输入相对视频首帧的秒数。",
+    "inputVideoOffsets": [
+      {
+        "n": 1,
+        "intent": "start",
+        "choice": "start",
+        "videoOffsetSeconds": 0
+      },
+      {
+        "n": 2,
+        "intent": "verify",
+        "choice": "verify",
+        "videoOffsetSeconds": 0.68
+      },
+      {
+        "n": 3,
+        "intent": "back",
+        "choice": "back",
+        "videoOffsetSeconds": 1.703
+      },
+      {
+        "n": 4,
+        "intent": "key-repeat-first",
+        "choice": "open_box",
+        "videoOffsetSeconds": 2.706
+      },
+      {
+        "n": 5,
+        "intent": "key-repeat-second",
+        "choice": "open_box",
+        "videoOffsetSeconds": 2.936
+      }
+    ]
+  },
+  "consoleErrors": [],
+  "abortReason": null,
+  "artifacts": {
+    "video": "trajectory.mp4",
+    "timeline": "timeline.jsonl",
+    "summary": "summary.json",
+    "framesDir": "frames/",
+    "framesMetadata": "frames.json",
+    "screenshots": [
+      "menu.png",
+      "final.png"
+    ]
+  }
+}
