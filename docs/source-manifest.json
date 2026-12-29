@@ -1,0 +1,362 @@
+{
+  "generatedAt": "2026-12-29T21:23:35.407Z",
+  "project": "退潮档案 / The Ebb File",
+  "version": "v1.0.0",
+  "tags": {
+    "v0_9_0": "05fc9e94420c312da388daf27c7072e72f2f0d2c",
+    "v1_0_0": "14460ce95af826f47046f4ff5c5069f5c304bcab"
+  },
+  "sourcePolicy": "全部游戏代码、叙事、SVG、文档和录制由本代理原创或由本项目工具生成；运行时无第三方依赖。原始 JPG 帧序列未逐文件列入清单，可由 tools/playtest.mjs 复现。",
+  "files": [
+    {
+      "path": "docs/changelog.md",
+      "bytes": 1343,
+      "sha256": "64b073f5bc1a77bf504516e44809816c85da21ee063c341db93a3d9705f64b46",
+      "source": "本代理原创说明、索引与校验结果",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "docs/delivery-spec.md",
+      "bytes": 6795,
+      "sha256": "69a079fd8328aa38be5a0c7166a1294552187fc0adea1c94f16b196e64b060fb",
+      "source": "本代理原创说明、索引与校验结果",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "docs/design-draft.md",
+      "bytes": 8822,
+      "sha256": "0db9901d0f9cb1902206ef7abf9b112b0c31682f000a077c7c121d136ebaf920",
+      "source": "本代理原创说明、索引与校验结果",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "docs/playtest-review.md",
+      "bytes": 10010,
+      "sha256": "2e96645d68012e46919188285cb18a5b527a025c380b67b39c28e916f2c1e491",
+      "source": "本代理原创说明、索引与校验结果",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "docs/review-index.json",
+      "bytes": 4928,
+      "sha256": "acb02ad967d60e31699eb86207aaebe6e981900a694a3de80da3a97624383ab0",
+      "source": "本代理原创说明、索引与校验结果",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "docs/rights-and-sources.md",
+      "bytes": 5751,
+      "sha256": "6794cbe08c6640ec114477348b96615d018f90ee68360b942ad884a181e8cf91",
+      "source": "本代理原创说明、索引与校验结果",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/story-graph.json",
+      "bytes": 5090,
+      "sha256": "264926ed7ed7b581d970d4e92d0b6295e017d80ec3c79fb623b559cfca3571b1",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v0.9.0-key-repeat-bug/final.png",
+      "bytes": 475418,
+      "sha256": "7137167c077c777d19d4ccc1b228d842e9225f803d9f5c7262cc69e4926b1488",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v0.9.0-key-repeat-bug/frames.json",
+      "bytes": 2712,
+      "sha256": "2f0e7f04cc8067e4514ffa438fbabe552b5e1ee83c7d9748b86d4c2d310cc2d4",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v0.9.0-key-repeat-bug/menu.png",
+      "bytes": 460041,
+      "sha256": "17ba108dc7fb1be5415235ff63c286b10830a45c81bf1ce4eab9a63736b15914",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v0.9.0-key-repeat-bug/summary.json",
+      "bytes": 14434,
+      "sha256": "1a777de46d6a3d25e015754634b6c1a7a235302588283fc67c1a1923f918329c",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v0.9.0-key-repeat-bug/timeline.jsonl",
+      "bytes": 38333,
+      "sha256": "107a9861b4e568c3f5674f05200172c9e619f140567c730e434407c58d1f9144",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v0.9.0-key-repeat-bug/trajectory.mp4",
+      "bytes": 166078,
+      "sha256": "ab8b003a22daf1a61aa0bcde82afaa146e195c8a1a1aca46e99432d2b450bc13",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-key-repeat-fixed/final.png",
+      "bytes": 517148,
+      "sha256": "094dcd4729e3b54eb76c7e605102170d3a710248d8f2ceee28c30307dd13470e",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-key-repeat-fixed/frames.json",
+      "bytes": 2234,
+      "sha256": "409ac8c76f9cf5977f5670e7c7afae707c5a4be9b249a01d6b035d95e46f5ca1",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-key-repeat-fixed/menu.png",
+      "bytes": 459998,
+      "sha256": "cb2930acf14bdfaacc0e9fc249d7abeece7f5b177ba986aadb1e70e163e7029d",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-key-repeat-fixed/summary.json",
+      "bytes": 12465,
+      "sha256": "86f6bd93f696873b1e2bf983369f7a1ecdc3b51d983c9cd3cc9e07ad0f767793",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-key-repeat-fixed/timeline.jsonl",
+      "bytes": 34568,
+      "sha256": "fa20d1ff916145b99e65b0ebddbdd8b2dc62ffc855fe617f0f2aace0591788b9",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-key-repeat-fixed/trajectory.mp4",
+      "bytes": 181728,
+      "sha256": "49608d4e98ddbfa2a033150849b0af79c69f00df83455e69e0f9713d6ed9a3fa",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-silence/ending-D.png",
+      "bytes": 492625,
+      "sha256": "32074806d2812d05cb883b4a8f09ef3a45ef4e2e4cbae5739cf647cc125d1faf",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-silence/frames.json",
+      "bytes": 8265,
+      "sha256": "8cdff43244aefb805f79379c5cc7c77d82d25b1ff0f4d401d7f18389544be518",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-silence/menu.png",
+      "bytes": 459998,
+      "sha256": "cb2930acf14bdfaacc0e9fc249d7abeece7f5b177ba986aadb1e70e163e7029d",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-silence/step-after-open.png",
+      "bytes": 475150,
+      "sha256": "adcbc7da4e7a17e2c4158be552e1a53378c97a98b39a0c244d518837fbff0bbf",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-silence/step-verify.png",
+      "bytes": 504543,
+      "sha256": "7d01b4be47279e9c93856cbb7bfdc4de55f924ec4e460adbd07bfd69185f0f85",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-silence/summary.json",
+      "bytes": 3165,
+      "sha256": "e63a7ca3dc6f45fa05bc861a27f267fde19267363f689ede1b8f93444a64622a",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-silence/timeline.jsonl",
+      "bytes": 80911,
+      "sha256": "8e60aed05318b82bf111368d102b3724a3a26d71159104f239b30f09e8b44b47",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-silence/trajectory.mp4",
+      "bytes": 610076,
+      "sha256": "047f3b4dbecbc03624d985f42ff8e070464b53055dbd951ec7916de72f4ac43d",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-truth/ending-A.png",
+      "bytes": 504159,
+      "sha256": "5013b23bcdf065ed438cf9905c3f25cdc02a831e14ca9f912914d62ebe528634",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-truth/frames.json",
+      "bytes": 10495,
+      "sha256": "d8660e8c56c066d1f6c0a0cdfd4b82f6273c79eb10bedbb273cc4d9924340d41",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-truth/menu.png",
+      "bytes": 459998,
+      "sha256": "cb2930acf14bdfaacc0e9fc249d7abeece7f5b177ba986aadb1e70e163e7029d",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-truth/step-after-open.png",
+      "bytes": 475150,
+      "sha256": "adcbc7da4e7a17e2c4158be552e1a53378c97a98b39a0c244d518837fbff0bbf",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-truth/step-verify.png",
+      "bytes": 504543,
+      "sha256": "7d01b4be47279e9c93856cbb7bfdc4de55f924ec4e460adbd07bfd69185f0f85",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-truth/summary.json",
+      "bytes": 4668,
+      "sha256": "bbfd1feae1a63339892f54e52f449066c390a4ffc362eb402c22814df1c7d253",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-truth/timeline.jsonl",
+      "bytes": 193266,
+      "sha256": "d46b7b18c86c653c95f5e090eac91cda492319e2b30f37f238bd674a44382553",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "evidence/v1.0.0-truth/trajectory.mp4",
+      "bytes": 1106279,
+      "sha256": "51e6daf591663c92c044f7d78fece4fad659b1b5b98d1ce7d9890badee543c1f",
+      "source": "由本项目代码与工具运行产生",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "index.html",
+      "bytes": 5802,
+      "sha256": "2a3b49c843dc45db006488ffe8218ab31e2326ac8c05e9f7a401e43ef01e4f29",
+      "source": "本代理原创；标准许可文本除外",
+      "license": "MIT"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1089,
+      "sha256": "0292e01d7a996096917c9f474c1c0c8361376f2c6287959b95385d8e9c95123f",
+      "source": "本代理原创；标准许可文本除外",
+      "license": "MIT"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "source": "本代理原创；标准许可文本除外",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "LICENSES/NOTICE.md",
+      "bytes": 566,
+      "sha256": "b15a1011a118be62838379b3ce9e024a63b58f9166c5e6d8df96e02fdedeb36e",
+      "source": "本代理原创；标准许可文本除外",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "package.json",
+      "bytes": 761,
+      "sha256": "e95aea1b282cf38476fbd701cd16dd4f4148f75e12f7bc6d2c62b90727914563",
+      "source": "本代理原创；标准许可文本除外",
+      "license": "MIT"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5093,
+      "sha256": "09ddd7456d4fb8ec0ae9afde8eec5a01861fa528afed17b2716e64cbeffd4f70",
+      "source": "本代理原创；标准许可文本除外",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "src/assets/harbor.svg",
+      "bytes": 6757,
+      "sha256": "444dcdfcbff61bfb5e305c5fa284ab53f3535be1efed38961c18c462ed129c4f",
+      "source": "本代理原创；叙事文本、引擎、样式与 SVG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "src/main.js",
+      "bytes": 14800,
+      "sha256": "8f84f6e4068c1fa1350a9da6e5098fbd56648aad341135b2bd1c5a285dce9088",
+      "source": "本代理原创；叙事文本、引擎、样式与 SVG",
+      "license": "MIT"
+    },
+    {
+      "path": "src/story.js",
+      "bytes": 24730,
+      "sha256": "2e6d661044a2a6d59a67bc7ae440cd2af62072df862791b249d56b4f791547ae",
+      "source": "本代理原创；叙事文本、引擎、样式与 SVG",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "src/style.css",
+      "bytes": 17467,
+      "sha256": "f2f9d587e996575a9fba5e3005e53192c6b4b5c649073c7b94c83cedaa411373",
+      "source": "本代理原创；叙事文本、引擎、样式与 SVG",
+      "license": "MIT"
+    },
+    {
+      "path": "tools/cdp.mjs",
+      "bytes": 8795,
+      "sha256": "4ed27817c44712595a02334b1847e7edcab054559108fabe5db421ade59e04e8",
+      "source": "本代理原创采集与校验工具",
+      "license": "MIT"
+    },
+    {
+      "path": "tools/check.mjs",
+      "bytes": 18745,
+      "sha256": "430420af5865a83519622049cd44ea82ac2fa5d54d3a56d36b6f4d8a7437931b",
+      "source": "本代理原创采集与校验工具",
+      "license": "MIT"
+    },
+    {
+      "path": "tools/playtest.mjs",
+      "bytes": 14790,
+      "sha256": "f8d2c84f6f76223961024f41906746d56e47cdb59ecf49e1db5af50420e9c6b0",
+      "source": "本代理原创采集与校验工具",
+      "license": "MIT"
+    },
+    {
+      "path": "tools/server.mjs",
+      "bytes": 2704,
+      "sha256": "a6830baad44fb6475e8585bc45328556ef6e807496d75d5f2954877e8b086722",
+      "source": "本代理原创采集与校验工具",
+      "license": "MIT"
+    },
+    {
+      "path": "tools/story-check.mjs",
+      "bytes": 6426,
+      "sha256": "303d20bf223c715ef715b7605ba765f94dc6a936b70167ada65021cc60bea438",
+      "source": "本代理原创采集与校验工具",
+      "license": "MIT"
+    }
+  ]
+}

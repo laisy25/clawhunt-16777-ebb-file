@@ -14,10 +14,11 @@
 | --- | --- | --- | --- | ---: | ---: | ---: | --- | --- |
 | S-01 | v1.0.0 | `truth` | `verify_stub` → `open_box` → `tape` → `journalist_tape` → `decision` | 28.215s | 17 | 6/6 | 结局 A“潮水会记得” | `evidence/v1.0.0-truth/` |
 | S-02 | v1.0.0 | `silence` | `verify_stub` → `open_box` → `decision` | 12.233s | 7 | 6/6 | 结局 D“静默” | `evidence/v1.0.0-silence/` |
-| R-01 | v0.9.0 | `bug` | `desk` → `open_box`，连续按 1 | 3.133s | 5 | 6/6 | 第二次输入跳到 `after_open` | `evidence/v0.9.0-key-repeat-bug/` |
-| R-02 | v1.0.0 | `bug` | 同 R-01，同按键间隔 | 3.083s | 4 | 6/6 | 停在 `open_box` | `evidence/v1.0.0-key-repeat-fixed/` |
+| R-01 | v0.9.0 | `bug` | `desk` → `open_box`，连续按 1 | 3.133s | 5（全部生效） | 6/6 | 第二次输入跳到 `after_open` | `evidence/v0.9.0-key-repeat-bug/` |
+| R-02 | v1.0.0 | `bug` | 同 R-01，同按键方式 | 3.083s | 5（游戏接受 4） | 6/6 | 停在 `open_box` | `evidence/v1.0.0-key-repeat-fixed/` |
 
 - 四条会话的 `summary.json` 均记录 `consoleErrors: []`；`abortReason` 为空。
+- “输入”在 `summary.counts.inputs` 中指录制到的输入事件；`finalState.inputs` 指游戏实际接受的输入。R-02 的第二次键盘事件被输入锁拦截，因此录制 5 次、接受 4 次。
 - 每个输入条目的 `wallMs` 与视频帧时间戳共用同一台机器的墙钟；`summary.alignment.inputVideoOffsets` 给出相对首帧的秒数。
 - 视频时长与 30fps 帧数、`frames.json` 首尾时间戳的核对结果在 `evidence/verification.json`。
 - 截图：S-01 的 `menu.png`、`step-verify.png`、`step-after-open.png`、`ending-A.png`；S-02 的 `menu.png`、`step-verify.png`、`ending-D.png`。

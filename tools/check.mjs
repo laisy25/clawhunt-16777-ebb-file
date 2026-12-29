@@ -92,6 +92,7 @@ const EXPECTED = [
     finalScene: 'ending_truth',
     ending: 'A',
     inputs: 17,
+    acceptedInputs: 17,
     evidence: 6,
     flags: ['heardTape', 'journalistInformed']
   },
@@ -103,6 +104,7 @@ const EXPECTED = [
     finalScene: 'ending_silence',
     ending: 'D',
     inputs: 7,
+    acceptedInputs: 7,
     evidence: 6,
     flags: []
   },
@@ -114,6 +116,7 @@ const EXPECTED = [
     finalScene: 'after_open',
     ending: null,
     inputs: 5,
+    acceptedInputs: 5,
     evidence: 6,
     flags: [],
     bug: 'skipped'
@@ -125,7 +128,8 @@ const EXPECTED = [
     finalPhase: 'playing',
     finalScene: 'open_box',
     ending: null,
-    inputs: 4,
+    inputs: 5,
+    acceptedInputs: 4,
     evidence: 6,
     flags: [],
     bug: 'fixed'
@@ -279,6 +283,7 @@ try {
     check(`${expected.dir}: no abort reason`, summary.abortReason === null, String(summary.abortReason));
     check(`${expected.dir}: input count matches`, inputs.length === summary.counts.inputs, `${inputs.length} vs ${summary.counts.inputs}`);
     check(`${expected.dir}: expected input count ${expected.inputs}`, inputs.length === expected.inputs, String(inputs.length));
+    check(`${expected.dir}: accepted input count is ${expected.acceptedInputs}`, summary.finalState?.inputs === expected.acceptedInputs, String(summary.finalState?.inputs));
     check(`${expected.dir}: state snapshot count matches`, stateEntries.length === summary.counts.stateSnapshots, `${stateEntries.length} vs ${summary.counts.stateSnapshots}`);
     check(`${expected.dir}: final evidence count is ${expected.evidence}`, summary.finalState?.evidence?.length === expected.evidence, String(summary.finalState?.evidence?.length));
     check(

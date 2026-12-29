@@ -68,8 +68,8 @@ node tools/check.mjs
 | --- | --- | --- | --- | --- |
 | S-01 | v1.0.0 | 完整路线：核验 → 开箱 → 听磁带 → 见许澄 → 决定 | 结局 A“潮水会记得”，17 次输入，6/6 证物，28.215s | `evidence/v1.0.0-truth/` |
 | S-02 | v1.0.0 | 开箱 → 直接决定 | 结局 D“静默”，7 次输入，6/6 证物，12.233s | `evidence/v1.0.0-silence/` |
-| R-01 | v0.9.0 | `desk` → `open_box` | 连续按 1，第二次输入跳过“空箱不空”，进入 `after_open`；5 次输入 | `evidence/v0.9.0-key-repeat-bug/` |
-| R-02 | v1.0.0 | `desk` → `open_box` | 同一按键间隔仍停在“空箱不空”；4 次输入 | `evidence/v1.0.0-key-repeat-fixed/` |
+| R-01 | v0.9.0 | `desk` → `open_box` | 连续按 1，第二次输入跳过“空箱不空”，进入 `after_open`；5 次输入（全部生效） | `evidence/v0.9.0-key-repeat-bug/` |
+| R-02 | v1.0.0 | `desk` → `open_box` | 同一按键间隔仍停在“空箱不空”；5 次录制输入（游戏接受 4 次） | `evidence/v1.0.0-key-repeat-fixed/` |
 
 完整评价、缺陷根因和修复见 [docs/playtest-review.md](docs/playtest-review.md)；五个结局的可达路径见 `evidence/story-graph.json`。
 
